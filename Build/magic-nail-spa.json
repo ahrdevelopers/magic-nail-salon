@@ -1,0 +1,9 @@
+{
+"TOTAL_MEMORY": 268435456,
+"dataUrl": "magic-nail-spa.data.unityweb",
+"asmCodeUrl": "magic-nail-spa.asm.code.unityweb",
+"asmMemoryUrl": "magic-nail-spa.asm.memory.unityweb",
+"asmFrameworkUrl": "magic-nail-spa.asm.framework.unityweb",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#222C36"
+}
